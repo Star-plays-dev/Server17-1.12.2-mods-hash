@@ -11,6 +11,10 @@
         "hash": "0c7d4b303322604c62bed0494f45ea0104c10fdbd4b54db777228c05c134ea50",
         "size": 1589229
     },
+    "CraftTweaker2-1.12-4.1.20.718.jar": {
+        "hash": "05bae86d528274be285e8aeaf0e70cf8210662c81268846d272281b932e39f97",
+        "size": 1616256
+    },
     "CustomMainMenu-MC1.12.2-2.0.9.1.jar": {
         "hash": "c96e0feb0126ae8f8c56083ffa2a4b7e35efa0d3a05e40ebaa29db0053bd50a3",
         "size": 4530885
@@ -62,6 +66,10 @@
     "LonelyBiome_1.12.2_2.0.0(1).jar": {
         "hash": "4b996f14cc853686eaff8cee91744ef8266c99ac5f4e04ff9454444762cf5f24",
         "size": 31130
+    },
+    "modchuma.jar": {
+        "hash": "ab388ce519016efe51585bb170cbece2e1511748936ccbf316b3a91ab7caf144",
+        "size": 5276316
     },
     "plonk-1.12.2-10.0.4.jar": {
         "hash": "4d83f6caf8008c3b84fb048db448d94148cb5ac0381394b69e915150c3d7be48",
