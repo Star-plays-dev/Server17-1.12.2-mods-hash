@@ -3,6 +3,10 @@
         "hash": "a8d5436f078838b570a2968d7f6885719f5f46fbb3c9fd9c6180cb5061253262",
         "size": 39884
     },
+    "BlockParticles-1.12.jar": {
+        "hash": "f7019a791b3ea3e5b9840130956ea53d7cb7c10be7846e3307b640ac1dbe94b9",
+        "size": 352664
+    },
     "clientfixer-1.12.2-1.9.jar": {
         "hash": "affd490dd56dee447f0b868b9fdd1a6ad797ca306fc8c7d871a265a719f70bad",
         "size": 13230
@@ -64,8 +68,8 @@
         "size": 31130
     },
     "modchuma.jar": {
-        "hash": "ce17748cb236e5811830e50e05e6041e3abcbb514eb3b994bdc52f6c2ffb1e40",
-        "size": 5354842
+        "hash": "0ac7912c03650b6d41d0915d719c42b834072530630cb07bc5a94fd2cd8804f7",
+        "size": 5370531
     },
     "plonk-1.12.2-10.0.4.jar": {
         "hash": "4d83f6caf8008c3b84fb048db448d94148cb5ac0381394b69e915150c3d7be48",
