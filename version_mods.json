@@ -68,8 +68,8 @@
         "size": 31130
     },
     "modchuma.jar": {
-        "hash": "0ac7912c03650b6d41d0915d719c42b834072530630cb07bc5a94fd2cd8804f7",
-        "size": 5370531
+        "hash": "1885c3d002f3de5d3163b044eaa2fdc97293b4044e3c13c5e2616c8e20fbf3dd",
+        "size": 5393294
     },
     "plonk-1.12.2-10.0.4.jar": {
         "hash": "4d83f6caf8008c3b84fb048db448d94148cb5ac0381394b69e915150c3d7be48",
@@ -78,6 +78,10 @@
     "RealisticTorches-1.12.2-2.1.1.jar": {
         "hash": "ce479286a73450015f3a39f4b58e3ae0f126f18973ccd4ba691481337d2b79f3",
         "size": 74187
+    },
+    "server17pipes-1.12.2-1.0.0.jar": {
+        "hash": "0b099ac901f8f5965927996f7790d2207ccfb4acc11e4cee7e8735f61d330fb1",
+        "size": 86350
     },
     "sit_1.12.x_v1.1.1.jar": {
         "hash": "f9e9ea024b8b588f7a2787760a4979f3395a4aaba02de9ffdcdf13b9a7a4cf10",
